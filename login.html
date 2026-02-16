@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>Login</title>
+        <link rel = "stylesheet" href = "style.css">
+        <script src = "script.js"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Rubik&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    </head>
+    <body class = "loginbody">
+        <div class = "mainlogin">
+            <div class = "loginp">
+                <p>User Login</p>
+            </div>
+            <form action = "login.php" method="post">
+            <input type = "email" placeholder="Email" id = "loginemail" class = "loginn" name = "email">
+            <input type = "password" placeholder="Passowrd" id = "loginpass" class = "loginn" name = "pass">
+            <input type="submit" class = "loginbtn" value = "Login">
+            </form>
+            <div class = "askdiv">
+                <p class = "ask">New User?</p>
+                <a href = "index.html" class = "asklink">Sign Up</a>
+            </div>
+            <p class = "OR">-------------------- OR --------------------</p>
+            <a href = "https://google.com">
+            <button class = "google">
+                <img src = "images/google.png">
+                Login with Google
+            </button>
+            </a>
+        </div>
+    </body>
+</html>

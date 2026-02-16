@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <title>Sign Up</title>
+        <link rel = "stylesheet" href = "style.css">
+        <script src = "script.js"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Rubik&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    </head>
+    <body class = "signupbody">
+        <!-- <img src = "images/background.jpg" class = "bgimg" height="100%" width="100%"> -->
+        <div class = "mainsignup">
+            <div class = "signp">
+                <p>Sign Up</p>
+            </div>
+            <form action = "signup.php" method="POST">
+            <input type = "text" placeholder="Name" class = "signup" id = "signname" name = "user" required>
+            <input type = "email" placeholder="Email" class = "signup" id = "signemail" name = "email">
+            <input type = "password" placeholder="Password" class = "signup" id = "signpass" name = "pass">
+            <input type = "submit" value = "Sign Up" class = signbtn>
+            </form>
+            <div class = "askdiv">
+            <p class = "ask">Do you have an account?</p>
+            <a href = "login.html" class = "asklink">Login</a>
+            </div>
+            <p class="OR">-------------------- OR --------------------</p>
+            <a href = "https://google.com">
+            <button class = "google">
+                <img src = "images/google.png">
+                Sign Up with Google
+            </button>
+            </a>
+        </div>
+    </body>
+</html>
